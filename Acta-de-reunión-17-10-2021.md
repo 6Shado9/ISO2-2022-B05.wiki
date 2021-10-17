@@ -7,6 +7,7 @@ Agenda: Extracción de requisitos funcionales
 Resumen de la sesión:
 
 Hemos hecho primera extracción de los requisitos funcionales.
+De uno de los requisitos no estábamos seguros, así que le mandamos un correo al jefe acerca de ello.
 
 Planeamos la próxima reunión. Fecha temporal: 24/10/21
 

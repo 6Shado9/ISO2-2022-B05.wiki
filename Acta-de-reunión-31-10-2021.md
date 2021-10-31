@@ -8,7 +8,8 @@ Orden del día:
 * Comenzar trabajo teórico
 
 Problemas previos a la reunión:
--La razón por la que hemos aplazado tanto la próxima reunión ha sido debida a que a varios integrantes les han ido surgiendo problemas para la fechas que se iban proponiendo. Por esa razón, la fecha en la cual los 6 miembros del grupo estaban disponibles para realizar la reunión ha acabado siendo el 31/10/2021.
+
+La razón por la que hemos aplazado tanto la próxima reunión ha sido debida a que a varios integrantes les han ido surgiendo problemas para la fechas que se iban proponiendo. Por esa razón, la fecha en la cual los 6 miembros del grupo estaban disponibles para realizar la reunión ha acabado siendo el 31/10/2021.
 
 Resumen de la reunión:
 1. Todos los miembros del grupo han conseguido clonar el repositorio de GitHub en Eclipse. Después de conseguir esto nos hemos encontrado un nuevo problema, realizar commits. Después de un rato intentando solucionarlo, hemos decidido aplazar este problema pidiéndole una tutoría al profesor.

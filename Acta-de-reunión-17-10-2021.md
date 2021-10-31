@@ -3,7 +3,7 @@
 Asistentes: ErnestoDemostenes.Molina@alu.uclm.es, Mario.Puebla1@alu.uclm.es, Cristian.Ballesteros@alu.uclm.es, Gregorio.Barchino@alu.uclm.es
 
 ## Orden del día 
-* Extracción de requisitos funcionales
+Extracción de requisitos funcionales
 
 ## Problemas previos a la reunión
 Debido a problemas con el horario escogido, Pablo y Noel no han podido acudir a la reunión, pero se reunirán esta tarde para solucionar los problemas con el enlazado de GitHub con Eclipse.

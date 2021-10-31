@@ -18,4 +18,4 @@ La razón por la que hemos aplazado tanto la próxima reunión ha sido debida a 
 ## Tareas a realizar
 * Mario se va a encargar de realidad el diagrama de CDU
 * Solicitar tutoría para solucionar el problema con los commits desde Eclipse
-* La próxima reunión queda sin definir por el momento. Esta se decidirá en la próxima sesión de laboratorio.
+* La próxima reunión queda sin definir por el momento. Esta se decidirá en la próxima sesión de laboratorio

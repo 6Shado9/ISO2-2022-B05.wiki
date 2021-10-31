@@ -1,12 +1,16 @@
-ACTA REUNIÓN 2 					12-10-2021
+# ACTA REUNIÓN 2 
 
 Asistentes: Noel.Fernandez@alu.uclm.es, ErnestoDemostenes.Molina@alu.uclm.es, Mario.Puebla1@alu.uclm.es, Cristian.Ballesteros@alu.uclm.es, Gregorio.Barchino@alu.uclm.es, Pablo.Garcia52@alu.uclm.es 
 
-Agenda: Creación del repositorio
+## Orden del día
+Creación del repositorio
 
-Resumen de la sesión: 
+## Problemas previos a la reunión
+No ha habido ningún problema que reportar antes de la reunión.
 
-En esta reunión hemos creado el repositorio local en eclipse para luego subirlo a github. También el creador del repositorio ha invitado a todos los componentes del grupo para que puedan acceder al mismo. 
--	Planeamos la próxima reunión. Fecha temporal: 17/10/21
+## Resumen de la sesión
+En esta reunión hemos creado el repositorio local en Eclipse para luego subirlo a GitHub. Luego, el creador del repositorio ha invitado al resto de componentes del grupo para que puedan acceder al mismo, pero nos hemos encontrado con el problema de que el resto de miembros no han podido clonar el repositorio en Eclipse.
 
-Problemas encontrados: Los integrantes del grupo no han podido clonar el repositorio. Hemos dejado ésta tarea para preguntarlo el día 13-10-2021 en clase.
+## Tareas a realizar
+* Preguntar en la próxima sesión de laboratorio acerca del problema con el clonado del repositorio de GitHub en Eclipse
+* Planeamos la próxima reunión para el 17/10/21 (fecha temporal)
